@@ -2,9 +2,9 @@
 
 Isi setelah membaca `README.md` dan `assignment/panduan-tugas.md`. Gunakan kalimat sendiri, dan isi di repository masing-masing.
 
-- Nama:
-- NIM:
-- Username GitHub:
+- Nama: michael kevin
+- NIM: 231054024
+- Username GitHub: kevin-viano
 
 ## Pertemuan ke-13 (batas Rabu, 30 Desember 2026, 23.59 WIB)
 Diisi pada branch `presensi-p13`.
@@ -12,7 +12,7 @@ Diisi pada branch `presensi-p13`.
 1. Dua RQ yang saya pilih dan alasannya (2–3 kalimat):
 2. Dua kata kunci yang akan saya coba pertama kali:
 
-- [ ] Saya sudah membaca README, panduan tugas, dan rubrik, serta mengisi presensi ini sendiri.
+- [x] Saya sudah membaca README, panduan tugas, dan rubrik, serta mengisi presensi ini sendiri.
 
 ## Pertemuan ke-14 (batas Selasa, 5 Januari 2027, 23.59 WIB)
 Diisi pada branch `laporan`. Biarkan kosong saat presensi pertemuan ke-13.
