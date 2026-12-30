@@ -2,9 +2,9 @@
 Internet of Things (IFT4133) – Informatika
 
 ### Identitas mahasiswa
-- Nama:
-- NIM:
-- Tahun akademik:
+- Nama: michael kevin
+- NIM: 231054024
+- Tahun akademik: 2023
 
 ### Langkah pengerjaan
 1. Baca `assignment/panduan-tugas.md` dan `assignment/rubrik-penilaian.md`.
