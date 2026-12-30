@@ -10,7 +10,20 @@ Isi setelah membaca `README.md` dan `assignment/panduan-tugas.md`. Gunakan kalim
 Diisi pada branch `presensi-p13`.
 
 1. Dua RQ yang saya pilih dan alasannya (2–3 kalimat):
-2. Dua kata kunci yang akan saya coba pertama kali:
+   RQ1: Bagaimana TinyML/Edge AI diterapkan pada satu bidang IoT, dan apa model serta perangkat yang digunakan?
+   RQ4: Apa tantangan keamanan, privasi, dan pembaruan model pada perangkat Edge AI?
+3. Dua kata kunci yang akan saya coba pertama kali:
+  a. ("TinyML" OR "Edge AI")
+AND
+("Internet of Things" OR IoT)
+AND
+(implementation OR application)
+
+b.("TinyML" OR "Edge AI")
+AND
+(quantization OR pruning OR "knowledge distillation")
+AND
+(accuracy OR latency OR memory OR energy)
 
 - [x] Saya sudah membaca README, panduan tugas, dan rubrik, serta mengisi presensi ini sendiri.
 
